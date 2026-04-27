@@ -1,0 +1,106 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-pluggy:python3-pluggy:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3-devel",
+      "python3-packaging",
+      "python3-pip",
+      "python3-setuptools",
+      "python3-setuptools_scm"
+    ],
+    "Provides": [
+      "python3dist(pluggy) = 1.5.0-1"
+    ],
+    "Requires": [
+      "python3"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/pluggy@1.5.0",
+    "purl_rpm": "pkg:rpm/python3-pluggy@1.5.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "pluggy",
+      "version": "1.5.0"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "ae286557d5ac83c28d62ccb696b6590a5d3b3b4f9fabb7082d46eda3b11b45b9",
+  "metadata_format": 2,
+  "package_dir": "python3-pluggy",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-pluggy.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "pluggy-1.5.0.tar.gz",
+        "gost12": "b8c470c5adb814840d6f8af21c74ab5af7ef670e8a6233f091756de1de2c0b35",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "pluggy-1.5.0.tar.gz",
+        "remote_url": "https://files.pythonhosted.org/packages/source/p/pluggy/pluggy-1.5.0.tar.gz",
+        "sha256": "2cffa88e94fdc978c4c574f15f9e59b7f4201d439195c3715ca9e2486f1d0cf1",
+        "size": 67955,
+        "token": "https://files.pythonhosted.org/packages/source/p/pluggy/pluggy-1.5.0.tar.gz",
+        "wanted": "pluggy-1.5.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.5.0-1",
+    "gost12": "f814bafa568d9815825c5ea2cbdf3987a49678c4459b62e06f4706f9691877a0",
+    "license": "MIT",
+    "name_tag": "python3-pluggy",
+    "preprocessed_sha256": "4fa92a6ee4b21d21b0bf47b757996011e0ccc326e363c13e883619bcffc139fe",
+    "release": "1",
+    "sha256": "3f4e74dd6a7e766d861a5d98b9a4d582d82d411d404265b07cd6616a89749e5d",
+    "summary": "A plugin management and development tool for Python",
+    "url": "https://pypi.org/project/pluggy/",
+    "version": "1.5.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "files.pythonhosted.org",
+      "pypi.org"
+    ]
+  }
+}

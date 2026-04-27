@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "pluggy-1.5.0.tar.gz",
+      "gost12": "b8c470c5adb814840d6f8af21c74ab5af7ef670e8a6233f091756de1de2c0b35",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "pluggy-1.5.0.tar.gz",
+      "remote_url": "https://files.pythonhosted.org/packages/source/p/pluggy/pluggy-1.5.0.tar.gz",
+      "sha256": "2cffa88e94fdc978c4c574f15f9e59b7f4201d439195c3715ca9e2486f1d0cf1",
+      "size": 67955,
+      "token": "https://files.pythonhosted.org/packages/source/p/pluggy/pluggy-1.5.0.tar.gz",
+      "wanted": "pluggy-1.5.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-pluggy",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.5.0-1",
+    "name": "python3-pluggy",
+    "release": "1",
+    "version": "1.5.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-pluggy.spec",
+    "gost12": "f814bafa568d9815825c5ea2cbdf3987a49678c4459b62e06f4706f9691877a0",
+    "preprocessed_sha256": "4fa92a6ee4b21d21b0bf47b757996011e0ccc326e363c13e883619bcffc139fe",
+    "sha256": "3f4e74dd6a7e766d861a5d98b9a4d582d82d411d404265b07cd6616a89749e5d"
+  }
+}

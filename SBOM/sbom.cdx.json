@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/pluggy/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-pluggy",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pluggy"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.5.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3f4e74dd6a7e766d861a5d98b9a4d582d82d411d404265b07cd6616a89749e5d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ae286557d5ac83c28d62ccb696b6590a5d3b3b4f9fabb7082d46eda3b11b45b9"
+        }
+      ],
+      "purl": "pkg:rpm/python3-pluggy@1.5.0-1",
+      "type": "library",
+      "version": "1.5.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2cffa88e94fdc978c4c574f15f9e59b7f4201d439195c3715ca9e2486f1d0cf1"
+        }
+      ],
+      "name": "pluggy-1.5.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://files.pythonhosted.org/packages/source/p/pluggy/pluggy-1.5.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "pluggy-1.5.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "pluggy",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-pluggy"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pluggy"
+        }
+      ],
+      "purl": "pkg:pypi/pluggy@1.5.0",
+      "type": "library",
+      "version": "1.5.0"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/pluggy/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-pluggy",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pluggy"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.5.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3f4e74dd6a7e766d861a5d98b9a4d582d82d411d404265b07cd6616a89749e5d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ae286557d5ac83c28d62ccb696b6590a5d3b3b4f9fabb7082d46eda3b11b45b9"
+        }
+      ],
+      "purl": "pkg:rpm/python3-pluggy@1.5.0-1",
+      "type": "library",
+      "version": "1.5.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

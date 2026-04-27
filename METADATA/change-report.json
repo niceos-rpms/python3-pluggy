@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "python3-pluggy",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.5.0-1",
+        "old": "1.5.0-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "python3-pluggy",
+        "old": "python3-pluggy"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.5.0",
+        "old": "1.5.0"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "pluggy-1.5.0.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "3f4e74dd6a7e766d861a5d98b9a4d582d82d411d404265b07cd6616a89749e5d",
+      "exists_in_core": true,
+      "new_sha256": "3f4e74dd6a7e766d861a5d98b9a4d582d82d411d404265b07cd6616a89749e5d",
+      "old_lock_sha256": "3f4e74dd6a7e766d861a5d98b9a4d582d82d411d404265b07cd6616a89749e5d"
+    },
+    "spec_file": "python3-pluggy.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "python3-pluggy",
+  "run_id": "20260427T175349Z"
+}
